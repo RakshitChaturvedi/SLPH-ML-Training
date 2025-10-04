@@ -1,0 +1,10 @@
+,field_name,label,cardinality,shannon_entropy,correlation_with_length,is_session_identifier,mov,cmp,lea,add,jmp
+0,Source Port,Port / Service,59,3.123739323599841,-0.19553349145347354,True,1500,300,500,150,400
+1,Destination Port,Port / Service,50,2.017588169327971,-0.4040151982507308,True,1500,300,500,150,400
+2,Sequence Number,Sequence / ID,4492,12.117345090611009,0.3441735655649731,False,1500,300,500,150,400
+3,Acknowledgement Number,Sequence / ID,804,4.330201930484799,-0.5465154018493383,False,1500,300,500,150,400
+4,Data Offset,Constant / Magic Number,1,0.0,0.0,False,1500,300,500,150,400
+5,Flags,Flags,2,0.8347843630963694,-0.8188162955235334,False,1500,300,500,150,400
+6,Window Size,Constant / Magic Number,10,0.3544459251387405,-0.13060841311352636,False,1500,300,500,150,400
+7,Checksum,Checksum,71,2.5763235567225413,0.16567154485965474,False,1500,300,500,150,400
+8,Urgent Pointer,Constant / Magic Number,1,0.0,0.0,False,1500,300,500,150,400
