@@ -1,0 +1,46 @@
+protocol: TCP
+fields:
+  - name: "Source Port"
+    offset: 0
+    length: 2
+    semantic_class: "Port / Service"
+
+  - name: "Destination Port"
+    offset: 2
+    length: 2
+    semantic_class: "Port / Service"
+
+  - name: "Sequence Number"
+    offset: 4
+    length: 4
+    semantic_class: "Sequence / ID"
+
+  - name: "Acknowledgement Number"
+    offset: 8
+    length: 4
+    semantic_class: "Sequence / ID"
+
+  - name: "Data Offset"
+    offset: 12
+    length: 1
+    semantic_class: "Constant / Magic Number" # often const in captures
+
+  - name: "Flags"
+    offset: 13
+    length: 1
+    semantic_class: "Flags"
+
+  - name: "Window Size"
+    offset: 14
+    length: 2
+    semantic_class: "Constant / Magic Number" # often decided once
+
+  - name: "Checksum"
+    offset: 16
+    length: 2
+    semantic_class: "Checksum"
+
+  - name: "Urgent Pointer"
+    offset: 18
+    length: 2
+    semantic_class: "Constant / Magic Number" # usually zero
